@@ -1,0 +1,200 @@
+/* Greenhash Energy – Seite ohne externe Inhalte (Schrift liegt lokal) */
+@font-face {
+  font-family: "Schibsted Grotesk";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400 900;
+  src: url("fonts/schibsted-grotesk-latin-wght-normal.woff2") format("woff2-variations");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
+    U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Schibsted Grotesk";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400 900;
+  src: url("fonts/schibsted-grotesk-latin-ext-wght-normal.woff2") format("woff2-variations");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329,
+    U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+:root {
+  --papier: #f6f8f5;
+  --flaeche: #e8eee9;
+  --tinte: #16231c;
+  --leise: #53635a;
+  --linie: #cfd9d1;
+  --marsch: #183d2c;
+  --gras: #2e7d4c;
+  --sonne: #e2ad12;
+  --sonne-hell: #f6dc87;
+  --miner: #2e7d4c;
+  --halle: #9aa89f;
+  --fokus: #1c6dd0;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --papier: #0f1713;
+    --flaeche: #16211b;
+    --tinte: #e6ede8;
+    --leise: #9db0a4;
+    --linie: #2a3a31;
+    --marsch: #cfe6d7;
+    --gras: #5fbf83;
+    --sonne: #f0c02d;
+    --sonne-hell: #6b5a1c;
+    --miner: #4fae74;
+    --halle: #5f6e65;
+    --fokus: #7fb2ff;
+    color-scheme: dark;
+  }
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--papier);
+  color: var(--tinte);
+  font: 400 1.0625rem/1.62 "Schibsted Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-feature-settings: "tnum" 0;
+}
+img, svg { max-width: 100%; display: block; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { color: var(--gras); }
+:focus-visible { outline: 3px solid var(--fokus); outline-offset: 3px; border-radius: 3px; }
+
+.huelle { width: min(1120px, 100% - 32px); margin-inline: auto; }
+.schmal { max-width: 40rem; }
+
+.springen { position: absolute; left: -999px; top: 8px; background: var(--tinte); color: var(--papier); padding: 8px 14px; z-index: 10; }
+.springen:focus { left: 16px; }
+
+/* Kopf */
+.kopf { border-bottom: 1px solid var(--linie); background: var(--papier); position: sticky; top: 0; z-index: 5; }
+.kopf .huelle { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 68px; }
+.marke { display: flex; align-items: center; gap: 12px; text-decoration: none; font-weight: 800; letter-spacing: -0.01em; font-size: 1.12rem; }
+.marke img { width: 30px; height: auto; }
+.marke span { color: var(--marsch); }
+.marke b { font-weight: 800; color: var(--gras); }
+nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 26px; font-size: 0.97rem; }
+nav a { text-decoration: none; color: var(--leise); }
+nav a:hover { color: var(--tinte); }
+@media (max-width: 860px) { nav { display: none; } }
+.kopf .tel { text-decoration: none; font-weight: 650; white-space: nowrap; font-feature-settings: "tnum" 1; }
+
+/* Einstieg */
+.einstieg { padding: clamp(40px, 6vw, 80px) 0 28px; }
+.oben { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(24px, 4vw, 64px); align-items: end; }
+@media (max-width: 900px) { .oben { grid-template-columns: 1fr; } }
+.einstieg h1 {
+  margin: 0;
+  font-size: clamp(2.6rem, 5.6vw, 4.9rem);
+  line-height: 0.98;
+  letter-spacing: -0.035em;
+  font-weight: 850;
+  color: var(--marsch);
+  max-width: 13ch;
+}
+.einstieg .vorspann { font-size: clamp(1.06rem, 1.35vw, 1.2rem); line-height: 1.55; max-width: 34rem; margin: 0 0 24px; color: var(--tinte); }
+.knoepfe { display: flex; flex-wrap: wrap; gap: 12px; }
+.knopf {
+  display: inline-block; padding: 13px 22px; border-radius: 6px; text-decoration: none; font-weight: 650;
+  background: var(--marsch); color: var(--papier); border: 1px solid var(--marsch);
+}
+.knopf:hover { background: var(--gras); border-color: var(--gras); color: #fff; }
+.knopf.leer { background: transparent; color: var(--marsch); }
+.knopf.leer:hover { background: var(--flaeche); color: var(--marsch); border-color: var(--marsch); }
+
+/* Tageskurve */
+.kurve { margin: clamp(32px, 4.5vw, 56px) 0 0; }
+.tageskurve { width: 100%; height: auto; overflow: visible; }
+.pv-flaeche { fill: var(--sonne-hell); opacity: 0.55; }
+.pv-linie { fill: none; stroke: var(--sonne); stroke-width: 3; stroke-linejoin: round; }
+.miner-flaeche { fill: var(--miner); }
+.halle-flaeche { fill: var(--halle); }
+.grundlinie, .tick line { stroke: var(--leise); stroke-width: 1; }
+.tick text { fill: var(--leise); font-size: 15px; text-anchor: middle; font-family: inherit; }
+.label { font-family: inherit; font-size: 19px; font-weight: 650; }
+.label-pv { fill: #9a7200; text-anchor: middle; }
+.label-miner { fill: #fff; text-anchor: middle; }
+.label-halle { fill: var(--leise); font-size: 15px; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .label-pv { fill: var(--sonne); } }
+.vorhang { transform-origin: 0 0; animation: aufdecken 2.4s cubic-bezier(.4, 0, .2, 1) .2s both; }
+@keyframes aufdecken { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@media (prefers-reduced-motion: reduce) { .vorhang { animation: none; } html { scroll-behavior: auto; } }
+.kurve figcaption { margin-top: 14px; color: var(--leise); font-size: 0.95rem; max-width: 46rem; }
+@media (max-width: 600px) { .label { font-size: 34px; } .tick text { font-size: 30px; } .label-halle { font-size: 30px; } .tick text:first-of-type { } }
+
+/* Eckdaten */
+.eckdaten { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; margin: clamp(48px, 7vw, 80px) 0 0; border-top: 2px solid var(--marsch); }
+.eckdaten div { padding: 18px 20px 4px 0; }
+.eckdaten dt { font-size: clamp(1.9rem, 3.4vw, 2.7rem); font-weight: 800; letter-spacing: -0.03em; color: var(--marsch); line-height: 1.05; font-feature-settings: "tnum" 1; }
+.eckdaten dd { margin: 6px 0 0; color: var(--leise); font-size: 0.97rem; line-height: 1.4; }
+@media (max-width: 760px) { .eckdaten { grid-template-columns: 1fr 1fr; } }
+
+/* Abschnitte */
+.abschnitt { padding: clamp(64px, 9vw, 120px) 0 0; }
+.abschnitt h2, .steuerung h2 {
+  margin: 0 0 18px; hyphens: auto; -webkit-hyphens: auto; overflow-wrap: break-word; font-size: clamp(1.9rem, 3.6vw, 2.9rem); line-height: 1.05; letter-spacing: -0.028em; font-weight: 800; color: var(--marsch);
+  max-width: 22ch;
+}
+.abschnitt h3 { margin: 0 0 6px; font-size: 1.16rem; letter-spacing: -0.01em; font-weight: 750; }
+.abschnitt p { margin: 0 0 14px; }
+.zweispaltig { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(24px, 5vw, 72px); align-items: start; }
+@media (max-width: 860px) { .zweispaltig { grid-template-columns: 1fr; } }
+
+.liste { list-style: none; margin: 0; padding: 0; }
+.liste li { padding: 18px 0; border-top: 1px solid var(--linie); }
+.liste li:last-child { border-bottom: 1px solid var(--linie); }
+.liste p { margin: 0; color: var(--leise); }
+
+/* dunkler Block: Steuerung */
+.steuerung { background: var(--marsch); color: #e8f0ea; margin-top: clamp(64px, 9vw, 120px); padding: clamp(56px, 8vw, 104px) 0; }
+.steuerung h2 { color: #fff; }
+.steuerung .liste li { border-color: rgba(255,255,255,.18); }
+.steuerung .liste p { color: #b9cbbf; }
+.steuerung .einleitung { color: #cfe0d4; font-size: 1.12rem; max-width: 34rem; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .steuerung { background: #12301f; } }
+
+/* Fotos */
+.fotos { display: grid; grid-template-columns: 2fr 1fr; grid-template-rows: auto auto; gap: 12px; margin-top: 32px; }
+.fotos figure { margin: 0; position: relative; overflow: hidden; border-radius: 4px; background: var(--flaeche); }
+.fotos figure:first-child { grid-row: span 2; aspect-ratio: 4 / 3.1; }
+.fotos figure:not(:first-child) { aspect-ratio: 4 / 3; }
+.fotos img { width: 100%; height: 100%; object-fit: cover; }
+.fotos .platzhalter { position: absolute; inset: 0; display: grid; place-items: center; color: var(--leise); font-size: 0.95rem; border: 1px dashed var(--linie); border-radius: 4px; text-align: center; padding: 12px; }
+@media (max-width: 640px) { .fotos { grid-template-columns: 1fr 1fr; } .fotos figure:first-child { grid-column: span 2; grid-row: auto; } }
+
+/* Für Betreiber */
+.betreiber { background: var(--flaeche); border-radius: 6px; padding: clamp(28px, 5vw, 56px); }
+.betreiber h2 { max-width: 24ch; }
+.pruefen { columns: 2 18rem; column-gap: 40px; margin: 18px 0 24px; padding-left: 1.1em; }
+.pruefen li { margin-bottom: 8px; break-inside: avoid; }
+
+/* Perspektive */
+.felder { display: flex; flex-wrap: wrap; gap: 8px 10px; list-style: none; padding: 0; margin: 22px 0 0; }
+.felder li { border: 1px solid var(--linie); border-radius: 999px; padding: 6px 14px; font-size: 0.95rem; color: var(--leise); }
+
+/* Kontakt */
+.kontakt .wege { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; border-top: 2px solid var(--marsch); margin-top: 28px; }
+.kontakt .wege div { padding: 18px 20px 0 0; }
+.kontakt .wege span { display: block; color: var(--leise); font-size: 0.95rem; }
+.kontakt .wege a, .kontakt .wege strong { font-size: clamp(1.1rem, 1.8vw, 1.35rem); font-weight: 700; text-decoration: none; overflow-wrap: anywhere; }
+.kontakt .wege a:hover { text-decoration: underline; }
+@media (max-width: 760px) { .kontakt .wege { grid-template-columns: 1fr; } }
+
+/* Fuß */
+.fuss { margin-top: clamp(72px, 10vw, 128px); border-top: 1px solid var(--linie); padding: 28px 0 40px; color: var(--leise); font-size: 0.93rem; }
+.fuss .huelle { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 28px; }
+.fuss nav ul { display: flex; gap: 22px; }
+@media (max-width: 860px) { .fuss nav { display: block; } }
+
+/* Rechtstexte */
+.recht { padding: clamp(40px, 6vw, 72px) 0 0; }
+.recht h1 { font-size: clamp(2rem, 4vw, 2.8rem); letter-spacing: -0.03em; color: var(--marsch); margin: 0 0 24px; line-height: 1.05; }
+.recht h2 { font-size: 1.2rem; margin: 32px 0 8px; }
+.recht p, .recht li { max-width: 44rem; }
+.recht address { font-style: normal; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .label-miner { fill: #0f1713; } }

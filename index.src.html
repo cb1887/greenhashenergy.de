@@ -3,189 +3,291 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Greenhash Energy – Erneuerbare Energie wirtschaftlicher nutzen</title>
+  <title>Greenhash Energy GbR – Erneuerbare Energie wirtschaftlicher nutzen</title>
   <meta name="description" content="Greenhash Energy aus Nordfriesland nutzt Überschüsse aus Photovoltaik als flexibel regelbare Last – mit Bitcoin-Minern und selbst entwickelter Steuerung. Seit 2026 im Betrieb.">
-  <meta name="theme-color" content="#183d2c">
+  <meta name="theme-color" content="#07110d">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="de_DE">
   <meta property="og:site_name" content="Greenhash Energy">
   <meta property="og:title" content="Greenhash Energy – Wir machen erneuerbare Energie wirtschaftlicher">
   <meta property="og:description" content="PV-Überschüsse als flexibel regelbare Last nutzen. Zwei Standorte in Nordfriesland, eigene Steuerung, seit 2026 im Betrieb.">
   <meta property="og:url" content="https://greenhashenergy.de/">
-  <meta property="og:image" content="https://greenhashenergy.de/assets/img/vorschau.png">
+  <meta property="og:image" content="https://greenhashenergy.de/assets/img/vorschau.jpg">
   <link rel="canonical" href="https://greenhashenergy.de/">
   <link rel="icon" href="assets/img/logo.webp" type="image/webp">
-  <link rel="preload" href="assets/fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/img/halle-abend.webp" as="image">
   <link rel="stylesheet" href="assets/site.css">
+  <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
-  <a class="springen" href="#inhalt">Zum Inhalt springen</a>
+  <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
 
-  <header class="kopf">
-    <div class="huelle">
-      <a class="marke" href="./" aria-label="Greenhash Energy – Startseite">
-        <img src="assets/img/logo.webp" alt="" width="61" height="80">
-        <span>Green<b>hash</b> Energy</span>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="Greenhash Energy – Startseite">
+        <img class="brand-logo" src="assets/img/logo.webp" alt="" aria-hidden="true" width="144" height="192">
+        <span class="brand-copy">
+          <span class="brand-name"><span class="green">Green</span>hash</span>
+          <span class="brand-sub">Energy</span>
+        </span>
       </a>
-      <nav aria-label="Hauptnavigation">
-        <ul>
-          <li><a href="#betrieb">Im Betrieb</a></li>
-          <li><a href="#ansatz">Ansatz</a></li>
-          <li><a href="#steuerung">Steuerung</a></li>
-          <li><a href="#betreiber">Für Anlagenbetreiber</a></li>
-          <li><a href="#ueber-uns">Über uns</a></li>
-        </ul>
+      <nav class="nav-links" aria-label="Hauptnavigation">
+        <a href="#betrieb">Im Betrieb</a>
+        <a href="#ueber-uns">Über uns</a>
+        <a href="#ansatz">Unser Ansatz</a>
+        <a href="#steuerung">Steuerung</a>
+        <a href="#kontakt">Kontakt</a>
       </nav>
-      <a class="tel" href="#kontakt">Kontakt</a>
+      <a class="button button-primary" href="#kontakt">Kontakt aufnehmen</a>
     </div>
   </header>
 
   <main id="inhalt">
-    <section class="einstieg">
-      <div class="huelle">
-        <div class="oben">
-          <h1>Wir machen erneuerbare Energie wirtschaftlicher.</h1>
-          <div>
-        <p class="vorspann">Wenn die Sonne mehr liefert, als gebraucht wird, schalten wir Rechenleistung zu – Stufe für Stufe, genau so viel, wie gerade übrig ist. So wird aus Strom, der sonst für wenig Geld eingespeist oder abgeregelt würde, zusätzliche Wertschöpfung.</p>
-        <div class="knoepfe">
-          <a class="knopf" href="#steuerung">So funktioniert es</a>
-          <a class="knopf leer" href="#kontakt">Kontakt aufnehmen</a>
-        </div>
+    <section class="hero" id="top">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Energie intelligent nutzen. Werte nachhaltig schaffen.</p>
+          <h1>Wir machen erneuerbare Energie <span class="accent">wirtschaftlicher.</span></h1>
+          <p class="lead">Greenhash Energy entwickelt intelligente Lösungen, damit Betreiber von Photovoltaik-, Wind- und anderen Energieanlagen ihren Strom auch bei sinkenden Einspeisevergütungen wirtschaftlich nutzen können. Durch flexibel steuerbare Verbraucher wie Bitcoin-Mining schaffen wir neue Wertschöpfung aus überschüssiger Energie.</p>
+          <div class="actions">
+            <a class="button button-primary" href="#betrieb">Mehr erfahren</a>
+            <a class="button button-outline" href="#kontakt">Kontakt aufnehmen</a>
           </div>
         </div>
+        <div class="hero-media">
+          <img src="assets/img/halle-abend.webp" width="1448" height="851" alt="Halle mit Photovoltaik auf dem Dach in der tief stehenden Sonne">
+          <div class="project-badge"><span class="live">In Betrieb seit 2026</span><br><strong>2 Standorte · 13 Miner</strong> in Nordfriesland</div>
+        </div>
+      </div>
+    </section>
 
-        <figure class="kurve">
+    <section class="benefits" aria-label="Kernvorteile">
+      <div class="container benefit-grid">
+        <article class="benefit">
+          <div class="benefit-icon" aria-hidden="true">☀</div>
+          <div><h3>Überschüssige Energie sinnvoll nutzen</h3><p>Statt ungenutzt einzuspeisen oder abzuregeln, schaffen wir zusätzlichen Mehrwert.</p></div>
+        </article>
+        <article class="benefit">
+          <div class="benefit-icon" aria-hidden="true">₿</div>
+          <div><h3>Bitcoin-Mining als flexible Last</h3><p>Dynamisch steuerbar und besonders geeignet für erneuerbare Energieüberschüsse.</p></div>
+        </article>
+        <article class="benefit">
+          <div class="benefit-icon" aria-hidden="true">↗</div>
+          <div><h3>Wirtschaftliche Perspektiven sichern</h3><p>Zusätzliche Wertschöpfung trotz sinkender Einspeisevergütungen und volatiler Strompreise.</p></div>
+        </article>
+        <article class="benefit">
+          <div class="benefit-icon" aria-hidden="true">♧</div>
+          <div><h3>Nachhaltig. Dezentral. Zukunftsorientiert.</h3><p>Für eine resiliente Energiezukunft und regionale Wertschöpfung.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="betrieb">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">Im Betrieb</p>
+          <h2>Vom Plan in den Betrieb.</h2>
+          <p class="section-intro">Was hier vor einigen Monaten noch als Vorhaben stand, läuft heute: An zwei Standorten in Nordfriesland nehmen unsere Miner den Überschuss der Photovoltaik ab – gesteuert von einer Software, die wir selbst entwickelt haben.</p>
+        </div>
+
+        <div class="stats">
+          <div class="stat"><b>2</b><span>Standorte in Nordfriesland</span></div>
+          <div class="stat"><b>13</b><span>Miner im Betrieb</span></div>
+          <div class="stat"><b>36&nbsp;kW</b><span>flexibel regelbare Last</span></div>
+          <div class="stat"><b>24/7</b><span>Steuerung und Überwachung aus eigener Entwicklung</span></div>
+        </div>
+
+        <figure class="chart-card" style="margin:0">
+          <div class="chart-head">
+            <h3>So folgen die Miner der Sonne</h3>
+            <div class="legende" aria-hidden="true"><span><i class="l-pv"></i>PV-Erzeugung</span><span><i class="l-miner"></i>Miner</span><span><i class="l-halle"></i>Verbrauch Halle</span></div>
+          </div>
           {{KURVE}}
-          <figcaption>Schematischer Tagesverlauf: Die Miner folgen der Sonne in Stufen und gehen zurück, sobald eine Wolke die Erzeugung drückt. Was die Halle selbst braucht, hat immer Vorrang.</figcaption>
+          <figcaption class="chart-note">Schematischer Tagesverlauf: Die Miner schalten in Stufen zu und gehen zurück, sobald eine Wolke die Erzeugung drückt. Was die Halle selbst braucht, hat immer Vorrang.</figcaption>
         </figure>
-
-        <dl class="eckdaten" id="betrieb">
-          <div><dt>2</dt><dd>Standorte in Nordfriesland</dd></div>
-          <div><dt>13</dt><dd>Miner im Betrieb</dd></div>
-          <div><dt>36&nbsp;kW</dt><dd>flexibel regelbare Last</dd></div>
-          <div><dt>Eigenbau</dt><dd>Steuerung und Überwachung selbst entwickelt</dd></div>
-        </dl>
       </div>
-    </section>
 
-    <section class="abschnitt">
-      <div class="huelle zweispaltig">
-        <h2>Vom Plan in den Betrieb.</h2>
-        <div class="schmal">
-          <p>Was hier vor einigen Monaten noch als Vorhaben stand, läuft heute: An zwei Standorten in Nordfriesland nehmen Bitcoin-Miner den PV-Überschuss ab – an einem davon mit Batteriespeicher, am anderen in einer Halle mit eigenem Verbrauch.</p>
-          <p>Die Steuerung dafür haben wir selbst geschrieben, weil keine fertige Lösung das konnte, was wir brauchten: auf Netz, Akku, Phasen und Wetter gleichzeitig zu achten und die Hardware dabei zu schonen.</p>
-        </div>
-      </div>
-      <div class="huelle">
-        <div class="fotos" aria-label="Fotos aus dem Betrieb">
-          <figure><div class="platzhalter">Foto folgt: Halle innen</div></figure>
-          <figure><div class="platzhalter">Foto folgt: Miner-Reihe</div></figure>
-          <figure><div class="platzhalter">Foto folgt: PV-Anlage</div></figure>
+      <div class="container" style="margin-top:2rem">
+        <div class="gallery" aria-label="Fotos aus dem Betrieb">
+          <figure class="g1"><img src="assets/img/halle-pv.webp" width="1400" height="1050" loading="lazy" alt="Halle mit Photovoltaik auf dem gesamten Dach"><figcaption>Die Sonne liefert – vom ganzen Hallendach</figcaption></figure>
+          <figure class="g2"><img src="assets/img/regal-miner.webp" width="1000" height="1333" loading="lazy" alt="Regal mit Bitcoin-Minern und Abluftschläuchen"><figcaption>Miner mit eigener Abluftführung</figcaption></figure>
+          <figure class="g3"><img src="assets/img/miner-logo.webp" width="1200" height="900" loading="lazy" alt="Antminer mit Greenhash-Aufkleber"><figcaption>Antminer S21 im Greenhash-Look</figcaption></figure>
+          <figure class="g4"><img src="assets/img/fassade-pv.webp" width="1200" height="900" loading="lazy" alt="Senkrecht montierte Solarmodule an einer Hallenfassade"><figcaption>PV an der Fassade</figcaption></figure>
+          <figure class="g5"><img src="assets/img/steuerung-bildschirm.webp" width="1200" height="900" loading="lazy" alt="Bildschirm mit der Oberfläche der Greenhash-Steuerung"><figcaption>Unsere Steuerung live in der Halle</figcaption></figure>
         </div>
       </div>
     </section>
 
-    <section class="abschnitt" id="ansatz">
-      <div class="huelle zweispaltig">
-        <div>
+    <section class="section section-soft" id="ueber-uns">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">Über uns</p>
+          <h2>Zwei Perspektiven. Ein gemeinsames Ziel.</h2>
+          <p class="section-intro">Greenhash Energy GbR wurde von Helge Jannsen und Christoph Burk gegründet. Gemeinsam verbinden wir Praxiserfahrung, technisches Verständnis und Interesse an erneuerbaren Energien und digitalen Infrastrukturen.</p>
+        </div>
+        <div class="people">
+          <article class="person">
+            <figure class="person-photo"><img src="assets/img/christoph.webp" width="800" height="1000" loading="lazy" alt="Christoph Burk"></figure>
+            <div class="person-body">
+              <h3>Christoph Burk</h3>
+              <p class="role">Mitgründer · Steuerung, Software und Technik</p>
+              <p>Notfallsanitäter und gelernter Anlagenmechaniker für Sanitär-, Heizungs- und Klimatechnik. Befasst sich seit Jahren intensiv mit Krypto-Technologien, Automatisierung und der technischen Einbindung digitaler Verbraucher.</p>
+            </div>
+          </article>
+          <article class="person">
+            <figure class="person-photo platzhalter" aria-label="Foto folgt"><span>HJ</span></figure>
+            <div class="person-body">
+              <h3>Helge Jannsen</h3>
+              <p class="role">Mitgründer · Anlagen, Bau und Energie</p>
+              <p>Notfallsanitäter und seit rund 20 Jahren im Bereich der erneuerbaren Energien tätig. Verfügt zudem über fundierte Kenntnisse im Bauwesen.</p>
+            </div>
+          </article>
+          <div class="mission-card team-card">
+            <figure class="team-photo"><img src="assets/img/team.webp" width="1000" height="1015" loading="lazy" alt="Die beiden Gründer von hinten in Greenhash-Shirts"></figure>
+            <p class="quote"><span class="quote-mark">„</span>Wir machen erneuerbare Energie wirtschaftlicher.<span class="quote-mark">“</span></p>
+            <p class="mission-label">Wir kommen beide aus dem Rettungsdienst. Unser Ziel: Erzeugung, Steuerung und digitale Nutzung zu einem intelligenten Gesamtsystem verbinden.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="ansatz">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">Unser Ansatz</p>
           <h2>Mining ist das Werkzeug – nicht der Zweck.</h2>
-          <p class="schmal">Bitcoin-Mining dient uns als flexibel regelbare elektrische Last. Die Leistungsaufnahme moderner ASIC-Miner lässt sich an verfügbare Erzeugung, Temperaturen und betriebliche Anforderungen anpassen.</p>
+          <p class="section-intro">Bitcoin-Mining dient zunächst als flexibel regelbare elektrische Last. Die Leistungsaufnahme moderner ASIC-Miner kann an verfügbare Erzeugung, Temperaturen und betriebliche Anforderungen angepasst werden.</p>
         </div>
-        <ul class="liste">
-          <li><h3>Überschüsse nutzen</h3><p>Strom aus Photovoltaik, Wind und weiteren regenerativen Quellen wird dort eingesetzt, wo er sonst nicht oder nur eingeschränkt wirtschaftlich genutzt werden könnte.</p></li>
-          <li><h3>Lasten flexibel steuern</h3><p>Digitale Verbraucher werden abhängig von Erzeugung, Netzbezug und Betriebszuständen hoch- oder heruntergeregelt.</p></li>
-          <li><h3>Automatisieren</h3><p>Steuerung und Überwachung führen Energieflüsse, Hardware und Umgebungsbedingungen zusammen – rund um die Uhr, ohne dass jemand danebenstehen muss.</p></li>
-          <li><h3>Wirkung erweitern</h3><p>Neben der digitalen Wertschöpfung betrachten wir die nutzbare Abwärme und die Einbindung in ganzheitliche Energiekonzepte.</p></li>
-        </ul>
+        <div class="cards">
+          <article class="card"><div class="number">01</div><h3>Überschüsse nutzen</h3><p>Strom aus Photovoltaik, Wind und weiteren regenerativen Quellen wird dort eingesetzt, wo er andernfalls nicht oder nur eingeschränkt wirtschaftlich genutzt werden könnte.</p></article>
+          <article class="card"><div class="number">02</div><h3>Lasten flexibel steuern</h3><p>Digitale Verbraucher werden abhängig von Erzeugung, Netzbezug und Betriebszuständen dynamisch hoch- oder heruntergeregelt.</p></article>
+          <article class="card"><div class="number">03</div><h3>Automatisieren</h3><p>Intelligente Steuerungs- und Überwachungslösungen führen Energieflüsse, Hardware und Umgebungsbedingungen zuverlässig zusammen.</p></article>
+          <article class="card"><div class="number">04</div><h3>Wirkung erweitern</h3><p>Neben der digitalen Wertschöpfung betrachten wir auch die nutzbare Abwärme und die Einbindung in ganzheitliche Energiekonzepte.</p></article>
+        </div>
       </div>
     </section>
 
-    <section class="steuerung" id="steuerung">
-      <div class="huelle zweispaltig">
+    <section class="section section-soft" id="steuerung">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">Steuerung</p>
+          <h2>Selbst entwickelt. Rund um die Uhr im Einsatz.</h2>
+          <p class="section-intro">Unsere Steuerung misst alle paar Sekunden, was die Anlage erzeugt und was gebraucht wird – und entscheidet dann, wie viele Miner mit welcher Leistung laufen.</p>
+        </div>
+        <div class="control">
+          <div class="control-media">
+            <video src="assets/video/steuerung.mp4" poster="assets/img/steuerung-poster.webp" muted loop playsinline preload="none" aria-label="Arbeit an der Steuerung vor dem Hallen-Bildschirm"></video>
+          </div>
+          <ul class="points">
+            <li><div class="number">01</div><div><h3>Stufen statt Ein und Aus</h3><p>Jeder Miner fährt in festen Leistungsstufen. Neue Stufen werden erst eingemessen, dann genutzt – das hält die Hardware stabil.</p></div></li>
+            <li><div class="number">02</div><div><h3>Netz und Akku im Blick</h3><p>Netzbezug wird vermieden, der Batteriespeicher behält seine Reserve für die Nacht.</p></div></li>
+            <li><div class="number">03</div><div><h3>Alle drei Phasen gleichmäßig</h3><p>Die Last wird so verteilt, dass keine Phase überlastet wird – auch wenn einzelne Miner gerade nicht laufen.</p></div></li>
+            <li><div class="number">04</div><div><h3>Schutz für die Hardware</h3><p>Temperatur, Frost und Netzteil werden überwacht. Bei Problemen regelt die Steuerung herunter oder schaltet ab.</p></div></li>
+            <li><div class="number">05</div><div><h3>Meldung aufs Handy</h3><p>Fällt etwas aus, wissen wir es innerhalb von Minuten – egal, wo wir gerade sind.</p></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="betreiber">
+      <div class="container operator">
         <div>
-          <h2>Unsere Steuerung in fünf Punkten.</h2>
-          <p class="einleitung">Sie misst alle paar Sekunden, was die Anlage erzeugt und was gebraucht wird, und entscheidet dann, wie viele Miner mit welcher Leistung laufen.</p>
-        </div>
-        <ul class="liste">
-          <li><h3>Stufen statt Ein und Aus</h3><p>Jeder Miner fährt in festen Leistungsstufen. Neue Stufen werden erst eingemessen, dann genutzt – das hält die Hardware stabil.</p></li>
-          <li><h3>Netz und Akku im Blick</h3><p>Netzbezug wird vermieden, der Batteriespeicher behält seine Reserve für die Nacht.</p></li>
-          <li><h3>Alle drei Phasen gleichmäßig</h3><p>Die Last wird so verteilt, dass keine Phase überlastet wird – auch wenn einzelne Miner gerade nicht laufen.</p></li>
-          <li><h3>Schutz für die Hardware</h3><p>Temperatur, Frost und Netzteil werden überwacht. Bei Problemen regelt die Steuerung herunter oder schaltet ab.</p></li>
-          <li><h3>Meldung aufs Handy</h3><p>Fällt etwas aus, wissen wir es innerhalb von Minuten – egal, wo wir gerade sind.</p></li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="abschnitt" id="betreiber">
-      <div class="huelle">
-        <div class="betreiber">
+          <p class="kicker">Für Anlagenbetreiber</p>
           <h2>Sie betreiben eine PV- oder Windanlage?</h2>
-          <p class="schmal">Wenn Ihr Strom zu niedrigen Preisen ins Netz geht oder zeitweise abgeregelt wird, kann eine flexible Last vor Ort sinnvoll sein. Wir schauen uns das gern gemeinsam an – unverbindlich, und wir sagen es offen, wenn es sich bei Ihnen nicht rechnet.</p>
-          <p>Worauf wir dabei schauen:</p>
-          <ul class="pruefen">
-            <li>Erzeugungsprofil über das Jahr</li>
-            <li>Vergütung, Direktvermarktung, Abregelung</li>
-            <li>Netzanschluss und Zähler</li>
-            <li>Platz, Belüftung und Abwärme vor Ort</li>
-          </ul>
-          <a class="knopf" href="#kontakt">Gespräch vereinbaren</a>
+          <p>Wenn Ihr Strom zu niedrigen Preisen ins Netz geht oder zeitweise abgeregelt wird, kann eine flexible Last vor Ort sinnvoll sein. Wir schauen uns das gern gemeinsam an – unverbindlich, und wir sagen es offen, wenn es sich bei Ihnen nicht rechnet.</p>
+          <a class="button button-primary" href="#kontakt">Gespräch vereinbaren</a>
         </div>
+        <ul class="checklist" aria-label="Worauf wir schauen">
+          <li>Erzeugungsprofil über das Jahr</li>
+          <li>Vergütung, Direktvermarktung, Abregelung</li>
+          <li>Netzanschluss und Zähler</li>
+          <li>Platz, Belüftung und Abwärme vor Ort</li>
+        </ul>
       </div>
     </section>
 
-    <section class="abschnitt" id="perspektive">
-      <div class="huelle zweispaltig">
-        <h2>Energy-Tech mit Entwicklungsspielraum.</h2>
+    <section class="section dicht" id="perspektive">
+      <div class="container future">
         <div>
-          <p class="schmal">Bitcoin-Mining ist unser erstes konkretes Einsatzfeld. Langfristig denken wir Greenhash Energy breiter – als Schnittstelle zwischen Energiewirtschaft, Digitalisierung, Automatisierung und technischer Infrastruktur.</p>
-          <ul class="felder">
-            <li>Intelligente Laststeuerung</li>
-            <li>Energiemanagement</li>
-            <li>PV-Optimierung</li>
-            <li>Batteriespeicher</li>
-            <li>Wärmenutzung</li>
-            <li>Direktvermarktung</li>
-            <li>Steuerungssoftware</li>
-            <li>Beratung für Energieerzeuger</li>
-          </ul>
+          <p class="kicker">Perspektive</p>
+          <h2>Energy-Tech mit Entwicklungsspielraum.</h2>
+          <p>Bitcoin-Mining ist unser erstes konkretes Einsatzfeld. Langfristig denken wir Greenhash Energy breiter – als Schnittstelle zwischen Energiewirtschaft, Digitalisierung, Automatisierung und technischer Infrastruktur.</p>
+        </div>
+        <div class="tags" aria-label="Perspektivische Entwicklungsfelder">
+          <span class="tag">Intelligente Laststeuerung</span><span class="tag">Energiemanagement</span><span class="tag">PV-Optimierung</span><span class="tag">Batteriespeicher</span><span class="tag">Wärmenutzung</span><span class="tag">Direktvermarktung</span><span class="tag">Steuerungssoftware</span><span class="tag">Beratung für Energieerzeuger</span>
         </div>
       </div>
     </section>
 
-    <section class="abschnitt" id="ueber-uns">
-      <div class="huelle zweispaltig">
-        <h2>Zwei Perspektiven. Ein gemeinsames Ziel.</h2>
-        <div class="schmal">
-          <p>Greenhash Energy GbR wurde von Helge Jannsen und Christoph Burk gegründet. Gemeinsam verbinden wir Praxiserfahrung, technisches Verständnis und Interesse an erneuerbaren Energien und digitalen Infrastrukturen.</p>
-          <p>Wir kommen beide aus dem Rettungsdienst und bringen unterschiedliche technische Erfahrungen ein. Helge ist Notfallsanitäter, seit rund 20 Jahren im Bereich der erneuerbaren Energien tätig und verfügt über fundierte Kenntnisse im Bauwesen.</p>
-          <p>Christoph ist ebenfalls Notfallsanitäter sowie gelernter Anlagenmechaniker für Sanitär-, Heizungs- und Klimatechnik und befasst sich seit Jahren mit Krypto-Technologien, Automatisierung und der technischen Einbindung digitaler Verbraucher.</p>
+    <section class="section dicht" id="kontakt">
+      <div class="container contact-panel">
+        <div>
+          <p class="kicker">Kontakt</p>
+          <h2>Interesse an einem Austausch?</h2>
+          <p>Wir freuen uns über den Austausch mit Betreibern erneuerbarer Energieanlagen, technischen Partnern und weiteren Interessierten. Schreiben Sie uns oder rufen Sie an.</p>
+          <p class="contact-data"><a href="mailto:jb@greenhashenergy.de">jb@greenhashenergy.de</a> · <a href="tel:+4915679555918">01567 9555918</a></p>
         </div>
-      </div>
-    </section>
-
-    <section class="abschnitt kontakt" id="kontakt">
-      <div class="huelle">
-        <h2>Interesse an einem Austausch?</h2>
-        <p class="schmal">Wir freuen uns über den Austausch mit Betreibern erneuerbarer Energieanlagen, technischen Partnern und weiteren Interessierten.</p>
-        <div class="wege">
-          <div><span>E-Mail</span><a href="mailto:jb@greenhashenergy.de">jb@greenhashenergy.de</a></div>
-          <div><span>Telefon</span><a href="tel:+4915679555918">01567 9555918</a></div>
-          <div><span>Sitz</span><strong>Bredstedt, Nordfriesland</strong></div>
+        <div class="contact-side">
+          <img class="mascot" src="assets/img/maskottchen.webp" width="480" height="480" loading="lazy" alt="">
+          <div class="contact-actions">
+            <a class="button button-primary" href="mailto:jb@greenhashenergy.de">E-Mail schreiben</a>
+            <a class="button button-outline" href="tel:+4915679555918">Anrufen</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="fuss">
-    <div class="huelle">
-      <span>© 2026 Greenhash Energy GbR</span>
-      <nav aria-label="Rechtliches">
-        <ul>
-          <li><a href="impressum.html">Impressum</a></li>
-          <li><a href="datenschutz.html">Datenschutz</a></li>
-        </ul>
-      </nav>
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <p><span class="footer-title">Greenhash Energy GbR</span><br>Helge Jannsen &amp; Christoph Burk<br>Jens-Patent-Weg 1 · 25821 Bredstedt<br><a href="mailto:jb@greenhashenergy.de">jb@greenhashenergy.de</a> · <a href="tel:+4915679555918">01567 9555918</a></p>
+      </div>
+      <div class="footer-links">
+        <p>Nordfriesland · Schleswig-Holstein</p>
+        <details id="impressum">
+          <summary>Impressum</summary>
+          <p><strong>Angaben gemäß § 5 DDG</strong><br><br>Greenhash Energy GbR<br>Jens-Patent-Weg 1<br>25821 Bredstedt<br><br>Vertreten durch die Gesellschafter:<br>Helge Jannsen und Christoph Burk<br><br><strong>Kontakt</strong><br>Telefon: <a href="tel:+4915679555918">01567 9555918</a><br>E-Mail: <a href="mailto:jb@greenhashenergy.de">jb@greenhashenergy.de</a></p>
+        </details>
+        <details id="datenschutz" class="privacy">
+          <summary>Datenschutzerklärung</summary>
+          <p class="privacy-heading"><strong>1. Verantwortlicher</strong></p>
+          <p>Greenhash Energy GbR, Helge Jannsen und Christoph Burk, Jens-Patent-Weg 1, 25821 Bredstedt, Telefon: 01567 9555918, E-Mail: <a href="mailto:jb@greenhashenergy.de">jb@greenhashenergy.de</a></p>
+          <p class="privacy-heading"><strong>2. Hosting bei GitHub Pages</strong></p>
+          <p>Diese Website wird über GitHub Pages bereitgestellt, einen Dienst der GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Beim Aufruf der Website verarbeitet GitHub technisch erforderliche Zugriffsdaten, insbesondere die IP-Adresse, Datum und Uhrzeit des Zugriffs, die aufgerufene Seite oder Datei, die zuvor besuchte Seite, den verwendeten Browser und das Betriebssystem. Die Verarbeitung erfolgt, um die Website bereitzustellen und ihre Stabilität und Sicherheit zu gewährleisten. Rechtsgrundlage ist Art. 6 Abs. 1 Buchst. f DSGVO. Unser berechtigtes Interesse besteht in einem sicheren und störungsfreien Betrieb dieser Website.</p>
+          <p>Dabei können Daten in die USA übermittelt werden. GitHub ist nach dem EU-US Data Privacy Framework zertifiziert. Die Übermittlung stützt sich auf den Angemessenheitsbeschluss der EU-Kommission (Art. 45 DSGVO).</p>
+          <p class="privacy-heading"><strong>3. Namensauflösung über Cloudflare</strong></p>
+          <p>Die Namensauflösung (DNS) unserer Domain erfolgt über die Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, USA. Cloudflare beantwortet dabei die Anfrage, unter welcher Adresse die Website erreichbar ist. Die Inhalte der Website laufen nicht über Cloudflare. Rechtsgrundlage ist Art. 6 Abs. 1 Buchst. f DSGVO. Cloudflare ist ebenfalls nach dem EU-US Data Privacy Framework zertifiziert.</p>
+          <p class="privacy-heading"><strong>4. Kontaktaufnahme</strong></p>
+          <p>Wenn Sie uns per E-Mail oder telefonisch kontaktieren, verarbeiten wir die von Ihnen mitgeteilten Daten ausschließlich zur Bearbeitung Ihrer Anfrage und für mögliche Anschlussfragen. Bezieht sich Ihre Anfrage auf die Anbahnung oder Durchführung eines Vertrags, erfolgt die Verarbeitung auf Grundlage von Art. 6 Abs. 1 Buchst. b DSGVO, in allen anderen Fällen auf Grundlage von Art. 6 Abs. 1 Buchst. f DSGVO. Die Daten werden gelöscht, sobald Ihre Anfrage abschließend bearbeitet wurde und keine gesetzlichen Aufbewahrungspflichten entgegenstehen.</p>
+          <p class="privacy-heading"><strong>5. Cookies, Tracking und externe Inhalte</strong></p>
+          <p>Diese Website setzt keine Cookies ein, verwendet keine Analyse- oder Trackingdienste und lädt keine Inhalte von anderen Anbietern nach. Auch Schriftart, Bilder und Video liegen auf unserem eigenen Webspace. Eine automatisierte Entscheidungsfindung oder ein Profiling findet nicht statt.</p>
+          <p class="privacy-heading"><strong>6. Ihre Rechte</strong></p>
+          <p>Sie haben nach Maßgabe der gesetzlichen Voraussetzungen das Recht auf Auskunft über Ihre gespeicherten personenbezogenen Daten sowie auf Berichtigung, Löschung oder Einschränkung der Verarbeitung. Darüber hinaus können Ihnen ein Recht auf Datenübertragbarkeit und ein Widerspruchsrecht gegen Verarbeitungen auf Grundlage berechtigter Interessen zustehen. Eine Nachricht an <a href="mailto:jb@greenhashenergy.de">jb@greenhashenergy.de</a> genügt.</p>
+          <p class="privacy-heading"><strong>7. Beschwerderecht</strong></p>
+          <p>Sie können sich bei einer Datenschutz-Aufsichtsbehörde beschweren. Zuständig in Schleswig-Holstein ist das Unabhängige Landeszentrum für Datenschutz Schleswig-Holstein, Holstenstraße 98, 24103 Kiel, Telefon 0431 988-1200, <a href="mailto:mail@datenschutzzentrum.de">mail@datenschutzzentrum.de</a>.</p>
+          <p>Stand: November 2026</p>
+        </details>
+      </div>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+      var chart = document.querySelector(".chart-card");
+      var video = document.querySelector(".control-media video");
+      if (!("IntersectionObserver" in window)) { chart && chart.classList.add("sichtbar"); return; }
+      new IntersectionObserver(function (es, o) {
+        es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("sichtbar"); o.unobserve(e.target); } });
+      }, { threshold: 0.35 }).observe(chart);
+      if (video && !still) {
+        new IntersectionObserver(function (es) {
+          es.forEach(function (e) { if (e.isIntersecting) { video.play().catch(function () {}); } else { video.pause(); } });
+        }, { threshold: 0.4 }).observe(video);
+      } else if (video) { video.controls = true; }
+    })();
+  </script>
 </body>
 </html>
